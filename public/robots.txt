@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gatekoneko141.github.io/OP_InstaLimon_release/sitemap.xml
